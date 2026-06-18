@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<title>Sign Up — SpiderWeb</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+		<link rel="stylesheet" href="styles.css">
+	</head>
+	<body>
+		<div class="scene" aria-hidden="true"></div>
+		<div class="binary-rain" aria-hidden="true"></div>
+		<main class="auth-shell">
+			<div class="auth-card">
+				<div class="auth-skull" aria-hidden="true">
+					<span class="home-actions__skull-face">☠</span>
+				</div>
+
+				<h2 class="auth-title">Create account</h2>
+
+				<form class="auth-form" action="#" method="post" autocomplete="on">
+					<div class="field-row">
+						<label class="field">
+							<span class="label-text">First Name</span>
+							<input type="text" name="firstName" required />
+						</label>
+						<label class="field">
+							<span class="label-text">Last Name</span>
+							<input type="text" name="lastName" required />
+						</label>
+					</div>
+
+					<label class="field">
+						<span class="label-text">Date of birth</span>
+						<input type="date" name="dob" required />
+					</label>
+
+					<label class="field">
+						<span class="label-text">Username</span>
+						<input type="text" name="username" required />
+					</label>
+
+					<label class="field">
+						<span class="label-text">Email</span>
+						<input type="email" name="email" required />
+					</label>
+
+					<label class="field">
+						<span class="label-text">Password</span>
+						<input type="password" name="password" required />
+					</label>
+
+					<label class="field">
+						<span class="label-text">Confirm password</span>
+						<input type="password" name="confirmPassword" required />
+					</label>
+
+					<div class="form-actions">
+						<button class="button button--ghost" type="button" onclick="location.href='index.html'">Cancel</button>
+						<button class="button button--solid" type="submit">Create account</button>
+					</div>
+				</form>
+			</div>
+		</main>
+
+		<script src="script.js"></script>
+	</body>
+</html>
