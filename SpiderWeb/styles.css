@@ -95,6 +95,14 @@ body.is-loaded .loading-screen { opacity: 0; visibility: hidden; pointer-events:
 .form-actions{display:flex;gap:.75rem;justify-content:flex-end;margin-top:.25rem}
 .auth-card .button{min-width:120px}
 
+.auth-error{grid-column:1 / -1;margin:.4rem 0 0;padding:.7rem .9rem;border-radius:.6rem;border:1px solid rgba(255,80,80,.4);background:rgba(255,80,80,.08);color:#ff9a9a;font-size:.9rem;text-align:center;animation:auth-error-in 200ms ease}
+@keyframes auth-error-in{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+
+.home-actions__buttons--session{gap:1rem;flex-wrap:wrap;justify-content:center}
+.home-actions__welcome{display:grid;place-items:center}
+.home-actions__welcome .home-actions__skull-face{font-size:clamp(3rem,6vw,5rem);line-height:1}
+.home-actions__greeting{color:var(--accent);font-size:1rem;font-weight:500;letter-spacing:.04em;text-shadow:0 0 10px rgba(0,255,128,.12)}
+
 @media (max-width:640px){.home-logo__wordmark{font-size:3.2rem}.home-actions__skull-face{font-size:4.4rem}.auth-skull{width:10rem;height:10rem;top:-5rem}}
 
 /* Marker label styles (from reference) */

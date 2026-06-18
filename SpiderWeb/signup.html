@@ -20,15 +20,15 @@
 
 				<h2 class="auth-title">Create account</h2>
 
-				<form class="auth-form" action="#" method="post" autocomplete="on">
+				<form class="auth-form" data-auth-form="signup" action="#" method="post" autocomplete="on">
 					<div class="field-row">
 						<label class="field">
 							<span class="label-text">First Name</span>
-							<input type="text" name="firstName" required />
+							<input type="text" name="firstName" autocomplete="given-name" required />
 						</label>
 						<label class="field">
 							<span class="label-text">Last Name</span>
-							<input type="text" name="lastName" required />
+							<input type="text" name="lastName" autocomplete="family-name" required />
 						</label>
 					</div>
 
@@ -39,22 +39,22 @@
 
 					<label class="field">
 						<span class="label-text">Username</span>
-						<input type="text" name="username" required />
+						<input type="text" name="username" autocomplete="username" required />
 					</label>
 
 					<label class="field">
 						<span class="label-text">Email</span>
-						<input type="email" name="email" required />
+						<input type="email" name="email" autocomplete="email" required />
 					</label>
 
 					<label class="field">
 						<span class="label-text">Password</span>
-						<input type="password" name="password" required />
+						<input type="password" name="password" autocomplete="new-password" required />
 					</label>
 
 					<label class="field">
 						<span class="label-text">Confirm password</span>
-						<input type="password" name="confirmPassword" required />
+						<input type="password" name="confirmPassword" autocomplete="new-password" required />
 					</label>
 
 					<div class="form-actions">
@@ -65,6 +65,7 @@
 			</div>
 		</main>
 
+		<script type="module" src="auth.js"></script>
 		<script src="script.js"></script>
 	</body>
 </html>
